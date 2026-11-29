@@ -70,3 +70,13 @@ g++ Exercice2.cpp -o Exercice2
 g++ Exercice3.cpp -o Exercice3
 ./Exercice3
 ```
+
+## TP1 - Pokemon Trading Card Game
+
+Le programme met en jeu des cartes Pokemon, Energie et Dresseur pour deux joueurs.
+
+```bash
+cd TP1
+g++ -std=c++17 main.cpp card.cpp PokemonCard.cpp EnergyCard.cpp TrainerCard.cpp player.cpp -o TP1
+./TP1
+```
