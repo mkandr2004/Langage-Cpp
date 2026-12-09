@@ -13,7 +13,7 @@ IndoorAccessPoint::IndoorAccessPoint(
 }
 
 string IndoorAccessPoint::getType() {
-    return "Outdoor";
+    return "Indoor";
 }
 
 void IndoorAccessPoint::printInfo() {

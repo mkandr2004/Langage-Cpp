@@ -13,7 +13,7 @@ HighDensityAccessPoint::HighDensityAccessPoint(
 }
 
 string HighDensityAccessPoint::getType() {
-    return "Outdoor";
+    return "HighDensity";
 }
 
 void HighDensityAccessPoint::printInfo() {

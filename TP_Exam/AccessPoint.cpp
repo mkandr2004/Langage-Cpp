@@ -103,7 +103,7 @@ string AccessPoint::getType(){
 }
 
 void AccessPoint::printInfo(){
-    cout << "Sensor of " << getType() << " type:" << endl;
+    cout << "Access point of " << getType() << " type:" << endl;
     cout << "Access point id : " << getApId() << endl;
     cout << "Model :" << getModel() << endl;
     cout << "Building :" << getBuilding() << endl;
